@@ -1,0 +1,7 @@
+services:
+  frontend:
+    build: 
+      context: ./dockerfile.frontend
+      dockerfile: dockerfile
+    ports:
+      - "8501:8501"
